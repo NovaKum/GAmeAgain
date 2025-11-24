@@ -1,0 +1,85 @@
+body {
+    background: #222;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+#gameArea {
+    width: 400px;
+    height: 600px;
+    background: #333;
+    border: 3px solid white;
+    margin: 20px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#player {
+    width: 40px;
+    height: 40px;
+    background: cyan;
+    position: absolute;
+    bottom: 10px;
+    left: 180px;
+    border-radius: 5px;
+}
+
+#enemy {
+    width: 40px;
+    height: 40px;
+    background: red;
+    position: absolute;
+    top: -50px;
+    left: 100px;
+}
+
+#scoreBox {
+    font-size: 22px;
+    margin-top: 10px;
+}
+/* พื้นหลังให้ดูน่าเล่น */
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* ปรับสี player เป็นขาวชมพู */
+#player {
+    background: #ffccff;
+}
+
+/* ปรับสี enemy เป็นชมพูอ่อน */
+#enemy {
+    background: #ff99cc;
+}
+
+/* กล่อง Game Over */
+#gameOverScreen {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    font-size: 28px;
+}
+
+#restartBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 20px;
+    border: none;
+    background: #ff66aa;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#restartBtn:hover {
+    transform: scale(1.05);
+}
